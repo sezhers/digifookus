@@ -19,6 +19,8 @@ Efekt ei piirdu ainult veebilehtedega. Reklaamideta kogemus laieneb ka YouTube'i
 
 Migratsioon oli minu jaoks üllatavalt lihtne ja kiire — kuna Brave on Chromiumi-põhine, töötavad peaaegu kõik Chrome'i laiendused samamoodi, sama sünkroonimise ja seadistuste loogikaga. Ei pidanud midagi käsitsi üles ehitama.
 
+Ühe erandiga, mis on tegelikult veel üks põhjus vahetada: Chrome lülitas 2025. aasta juulis (versioonis 138) lõplikult välja kõik vanema tehnilise standardi ehk Manifest V2 laiendused — sealhulgas populaarseima reklaamiblokeerija uBlock Origin. Chrome'is on alles vaid selle piiratud võimalustega versioon uBlock Origin Lite. Brave'i sisseehitatud blokeerija (Shields) ei sõltu Chrome'i laienduste reeglitest üldse, ja Brave on lubanud uBlock Origin'it ka edaspidi toetada.
+
 Lisaks on Brave'is olemas hulk privaatsusvõimalusi, mida Chrome'is pole — saidipõhine juhtimine, mis täpselt on blokeeritud, ja rohkem kontrolli selle üle, mida veebilehed sinu kohta teada saavad.
 
 See, mis mind lõpuks veenis, oli kombinatsioon kahest asjast: üleminek oli valutu ja tulemus — reklaamivaba elu peaaegu kõikjal, sh YouTube'is — oli kohe tuntav.

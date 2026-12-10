@@ -15,8 +15,8 @@ Nii Androidil kui iPhone'il on igal seadmel oma **reklaami-ID** — unikaalne tu
 
 Mõlemal platvormil saab selle seadetest välja lülitada või lähtestada:
 
-- **iPhone**: Seaded → Privaatsus ja turvalisus → Reklaamid → lülita "Personaliseeritud reklaamid" välja.
-- **Android**: Seaded → Privaatsus → Reklaamid → "Kustuta reklaami ID" või "Lülita reklaamide isikupärastamine välja" (täpne asukoht erineb tootjati).
+- **iPhone**: Seaded → Privaatsus ja turvalisus → **Jälgimine** → lülita "Luba äppidel taotleda jälgimist" välja. Nii ei saa ükski äpp reklaami-ID-le ligi ega küsi ka luba seda kasutada. (Sama menüü all olev "Apple'i reklaamid" → "Personaliseeritud reklaamid" puudutab ainult Apple'i enda reklaame, mitte teisi äppe.)
+- **Android**: Seaded → Privaatsus → Reklaamid → "Kustuta reklaami ID" (täpne asukoht erineb tootjati, nt Samsungil on see menüüs Turvalisus ja privaatsus).
 
 Väljalülitamine ei tähenda, et reklaame enam ei näe — need lihtsalt ei ole enam sinu käitumise põhjal valitud. Reklaame jääb sama palju, aga need on juhuslikumad, mitte sinu jälgitud otsingute põhjal valitud.
 

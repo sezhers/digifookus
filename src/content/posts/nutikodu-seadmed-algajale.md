@@ -20,6 +20,16 @@ Enamik nutikodu seadmeid suhtleb ühel viisil kahest: kõik seadmed ühendatakse
 
 Kui plaanid osta seadmeid mitmelt tootjalt (tõenäoliselt paratamatu, kui otsid parimat hinna-kvaliteedi suhet igas kategoorias), tasub eelistada seadmeid, mis toetavad levinud ühendusstandardeid — need suhtlevad omavahel ilma, et peaksid iga tootja jaoks eraldi äppi avama.
 
+### Otsi pakendilt Matteri logo
+
+Tänaseks on selleks ühiseks standardiks kujunenud **Matter**, mille taga on Apple, Google, Amazon, Samsung ja sajad teised tootjad. Matter-seade töötab nii Apple Home'i, Google Home'i, Amazon Alexa kui Samsung SmartThingsiga — sa ei pea enne ostmist otsustama, millise tootja "ökosüsteemi" jääd, ja võid hiljem ka vahetada.
+
+Mõned praktilised asjad, mida teada:
+
+- **Matter areneb kiiresti.** Versioon 1.5 (november 2025) lisas toe turvakaameratele, rulookardinatele ja energiakasutuse jälgimisele; 2026. aasta keskel välja kuulutatud 1.6 lihtsustab seadistamist veelgi. Kontrolli siiski, kas sinu kasutatav äpp uut seadmetüüpi juba toetab — platvormid jõuavad standardile järele aeglasemalt.
+- **Paljud Matter-seadmed kasutavad Thread-võrku** — energiasäästlik võrk, mille jaoks on vaja n-ö piirruuterit (*Thread border router*). Selle rolli täidab sageli seade, mis sul juba kodus on, näiteks uuem nutikõlar või meediakeskus.
+- **Soodsad seadmed on kohal.** Näiteks IKEA on toonud 2026. aastal turule üle 20 uue Matter-toote, millest odavaimad maksavad alla kümne euro.
+
 ## Kust alustada
 
 **Nutipirnid ja pistikupesad.** Odavaim ja lihtsaim sissejuhatus — ei nõua elektri- ega kaabeldustöid, saab seadistada minutitega, ja annab kohe tunda, mis kasu ajastamine ja kaugjuhtimine pakuvad (nt tuled, mis lülituvad välja, kui unustad need sisse).

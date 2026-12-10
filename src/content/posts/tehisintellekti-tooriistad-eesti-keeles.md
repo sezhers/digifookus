@@ -14,6 +14,22 @@ author: sergei
 
 Veel mõni aasta tagasi oli eesti keel enamiku tehisintellekti tööriistade jaoks n-ö väike keel — vähe treeningandmeid, kohmakas lauseehitus, sagedased vead käänetes. See on kiiresti muutunud. Suuremad keelemudelid on tänaseks eesti keelega üsna hästi kursis, kuigi erinevused mudelite vahel on endiselt tuntavad.
 
+## Levinumad tööriistad
+
+- **ChatGPT** (OpenAI) — kõige tuntum vestlusrobot, laialt kasutusel ka Eesti koolides (vt allpool).
+- **Claude** (Anthropic) — tugev pikkade dokumentide ja kirjutamise juures.
+- **Gemini** (Google) — seotud Google'i teenustega nagu Gmail, Docs ja Drive.
+- **Microsoft Copilot** — sisse ehitatud Windowsi ja Microsoft 365 rakendustesse (Word, Excel, Outlook).
+- **Neurotõlge** (Tartu Ülikool) — eesti teadlaste loodud masintõlkesüsteem, mis on spetsialiseerunud eesti ja teiste piirkonna keelte tõlkimisele.
+
+Kõigil suurematel on tasuta versioon, nii et parim viis valida on proovida sama ülesannet mitmega.
+
+## TI-Hüpe: tehisintellekt Eesti koolides
+
+Eesti on tehisintellekti hariduses üks esimesi riike, kes on seda teinud riiklikul tasandil. 2025. aasta sügisel käivitatud programm **TI-Hüpe** tõi tehisintellekti tööriistad gümnaasiumidesse: õpilastele mõeldud õpiäpp põhineb ChatGPT Edu-l ja on kohandatud koostöös Haridus- ja Teadusministeeriumi ning Eesti ülikoolide teadlastega, õpetajad said ligipääsu ka ChatGPT ja Gemini tasulistele versioonidele. 2026/27. õppeaastal laieneb programm ka kutseõppesse.
+
+Programmi eesmärk pole AI-ga kodutöid teha lasta, vaid õpetada seda kriitiliselt ja mõistlikult kasutama — sama oskus, mis tuleb kasuks ka täiskasvanule.
+
 ## Mida hinnata, kui valid tööriista
 
 **Keeleoskus pole ainult tõlkimine.** Hea test pole "kas mudel mõistab eesti keelt", vaid "kas mudel kirjutab eesti keeles loomulikult" — kas käänded, kokku-lahkukirjutus ja lauserütm kõlavad nagu inimese kirjutatud, mitte tõlgitud tekst.
