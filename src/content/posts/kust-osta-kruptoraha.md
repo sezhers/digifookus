@@ -32,7 +32,7 @@ Litsents ei tähenda, et krüptoraha ise oleks turvaline investeering — hind v
 
 | | Kraken | Coinbase | Robinhood |
 |---|---|---|---|
-| Lihtne äpp | 1% + hinnavahe | hinnavahe + Coinbase'i tasu | 0,95% |
+| Lihtne äpp | 1% + hinnavahe | ~2% hinnavahe + Coinbase'i tasu | 0,95% |
 | Pro versioon | Kraken Pro: 0,40% / 0,80% | Coinbase Advanced: alates 0,25% / 0,50% | puudub — kõigile sama hind |
 | Euro sissemakse | SEPA | SEPA | SEPA |
 | Kellele sobib | aktiivsemale ostjale | algajale ja suuremale valikule | lihtsaks ostuks, kui kasutad juba Robinhoodi |
@@ -72,7 +72,7 @@ Praktikas: kui ostad korraga paarsada eurot või rohkem, on Kraken Pro peaaegu a
 
 **Tasud — Coinbase vs Coinbase Advanced:**
 
-- **Tavalises Coinbase'i äpis** koosneb hind kahest osast: hinnavahe (tavaliselt umbes 0,5%, kõikuval turul rohkem) ja Coinbase'i tasu, mis sõltub makseviisist. Täpse summa näed enne ostu kinnitamist.
+- **Tavalises Coinbase'i äpis** koosneb hind kahest osast: hinnavahe (Coinbase'i veebiversioon näitas meie kontrollimisel umbes 2%) ja Coinbase'i tasu, mis sõltub makseviisist. Täpse summa näed enne ostu kinnitamist.
 - **Coinbase Advanced'is** hinnavahet pole ja tasud on maker/taker põhised, algtasemel **0,25% / 0,50%**, suurema mahuga madalamad. Kehtivad tasud näed sisselogituna Coinbase Advanced'i tasude lehelt.
 - **Coinbase One** tellimus kaotab tavatehingute tasu teatud kuise limiidi ulatuses.
 
@@ -97,7 +97,7 @@ Praktikas: kui ostad korraga paarsada eurot või rohkem, on Kraken Pro peaaegu a
 | Kraken äpp | 5,00 € + hinnavahe |
 | Kraken Pro, turuorder (taker) | 4,00 € |
 | Kraken Pro, limiitorder (maker) | 2,00 € |
-| Coinbase äpp | hinnavahe + Coinbase'i tasu |
+| Coinbase äpp | ~10 € hinnavahe + Coinbase'i tasu |
 | Coinbase Advanced, turuorder (taker) | 2,50 € |
 | Coinbase Advanced, limiitorder (maker) | 1,25 € |
 | Robinhood | 4,75 € |
