@@ -1,6 +1,6 @@
 ---
-title: Krüptorahad vs krüptograafia — mille poolest need erinevad?
-description: Kolm terminit, mida sageli kokku aetakse — krüptograafia, plokiahel ja krüptoraha — aga mis tähendavad tegelikult kolme eri asja.
+title: Krüptorahad vs krüptograafia — mis on krüptoraha ja mille poolest need erinevad?
+description: Mis on krüptoraha, millised krüptorahad on olemas (Bitcoin, Ethereum, stabiilsed mündid) ja miks krüptoraha, plokiahel ja krüptograafia on kolm eri asja.
 published: 2026-08-02
 category: Krüptorahad
 tags:
@@ -25,6 +25,17 @@ Plokiahel on hajutatud muutmiskindel andmebaas, mis kasutab krüptograafiat oma 
 ## Krüptoraha — üks rakendus
 
 Krüptoraha (Bitcoin, Ethereum ja sarnased) on plokiahela peale ehitatud digitaalne vara. See on kõige tuntum plokiahela rakendus, aga kaugeltki mitte ainus — ja plokiahela olemasolu ei tähenda, et see raha on automaatselt turvaline investeering. Krüptoraha hind kõigub, seadusandlus on riigiti erinev ja maksustamise reeglid Eestis ning mujal maailmas vajavad omaette tähelepanu.
+
+## Mis on krüptoraha ja millised krüptorahad on olemas?
+
+Krüptoraha on digitaalne raha, mille tehinguid ei kinnita pank ega keskasutus, vaid plokiahela võrgustik. Omandit tõestab privaatvõti — kes võtit kontrollib, see kontrollib ka raha. Erinevaid krüptorahasid on tuhandeid, aga enamik neist kuulub mõnda järgmistest rühmadest:
+
+- **Bitcoin** — esimene krüptoraha (2009). Loodud eelkõige maksevahendi ja väärtuse hoidjana; uusi münte tekib piiratud koguses.
+- **Ethereum** — platvorm, millel saab käivitada nutilepinguid ja rakendusi. Selle oma valuuta on ether (ETH).
+- **Stabiilsed mündid** (USDT, USDC, EURC jt) — krüptorahad, mille väärtus on seotud dollari või euroga, et vältida suuri hinnakõikumisi.
+- **Muud mündid ja tokenid** — erinevate projektide oma valuutad, sh nn meemimündid. Siin on riskid kõige suuremad ja paljud projektid kaovad sama kiiresti, kui tekkisid.
+
+Kust krüptoraha osta ja mis see maksab, võrdlen eraldi artiklis [Kraken, Coinbase ja Robinhood](/kruptorahad/kust-osta-kruptoraha/). Kui tahad krüptoraha ise hoida, loe ka [märkmeid külmrahakottide kohta](/kruptorahad/kulmrahakoti-esimene-kogemus/).
 
 ## Miks vahe loeb
 

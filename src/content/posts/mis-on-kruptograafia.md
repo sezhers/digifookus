@@ -1,6 +1,6 @@
 ---
 title: Mis on krüptograafia?
-description: Krüpteerimine, HTTPS ja lukuga pitser postkastil — kõik see põhineb samadel matemaatilistel ideedel. Lihtne sissejuhatus ilma valemiteta.
+description: Mis on krüptograafia, kuidas krüpteerimine töötab ja mida teeb krüptograaf? Lihtne sissejuhatus ilma valemiteta — HTTPS-ist digiallkirjani.
 published: 2026-08-01
 category: Krüptograafia
 tags:
@@ -29,6 +29,10 @@ Kui aadressiribal on lukuikoon ja aadress algab https-iga, kasutad juba krüptog
 Sõnumirakendused nagu Signal kasutavad otspunktkrüpteeringut, mis tähendab, et isegi rakenduse enda pakkuja ei näe sõnumite sisu — ainult saatja ja saaja seadmed omavad vajalikke võtmeid.
 
 Paroolihaldurid ja pilveteenused krüpteerivad sinu andmed enne, kui need üldse serverisse jõuavad, nii et ka andmelekke korral jäävad need lugematuks.
+
+## Kes on krüptograaf?
+
+Krüptograaf on matemaatika- ja infoturbespetsialist, kes loob ja analüüsib krüpteerimisalgoritme ning turvalisi protokolle — näiteks neid, millel põhinevad HTTPS, ID-kaart või sõnumirakenduste krüpteering. Krüptograafi töö on ka teiste lahendustes nõrkusi otsida: algoritm loetakse usaldusväärseks alles siis, kui paljud krüptograafid on seda aastaid murda proovinud ja see pole õnnestunud. Krüptograafid töötavad ülikoolides, infoturbe- ja tarkvaraettevõtetes ning riigiasutustes; Eestis on krüptograafia uurimisel pikk traditsioon just tänu e-riigi lahendustele.
 
 ## Miks see on oluline ka siis, kui sul "pole midagi varjata"
 

@@ -54,6 +54,28 @@ export const wikilinkResolver = {
   },
 };
 
+// ── HAST plugin: mark affiliate / referral links ─────────────────────────────
+// Google expects paid and affiliate links to carry rel="sponsored". Add a
+// prefix here when a new referral link is used in content.
+const AFFILIATE_PREFIXES = [
+  'https://invite.kraken.com/',
+  'https://www.coinbase.com/join/',
+  'https://join.robinhood.com/',
+];
+
+export const affiliateLinks = {
+  name: 'affiliate-links',
+  element: {
+    filter: ['a'],
+    visit(node: any, ctx: any) {
+      const href = node.properties?.href as string | undefined;
+      if (!href || !AFFILIATE_PREFIXES.some((p) => href.startsWith(p))) return;
+      ctx.setProperty(node, 'rel', 'sponsored noopener');
+      ctx.setProperty(node, 'target', '_blank');
+    },
+  },
+};
+
 // ── Text extraction from MDAST child nodes ────────────────────────────────────
 function extractHtml(node: any): string {
   if (!node) return '';
