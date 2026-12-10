@@ -2,6 +2,7 @@
 title: Miks vahetada brauserit, mitte ainult otsingumootorit
 description: Otsingumootori vahetamine on tuttav nõuanne. Vähem räägitakse sellest, et brauseri enda vahetus mõjutab kogu sirvimist, mitte ainult otsingut.
 published: 2026-08-12
+updated: 2026-12-10
 category: Privaatsus
 tags:
   - privaatsus

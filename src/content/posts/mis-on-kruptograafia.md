@@ -2,6 +2,7 @@
 title: Mis on krüptograafia?
 description: Mis on krüptograafia, kuidas krüpteerimine töötab ja mida teeb krüptograaf? Lihtne sissejuhatus ilma valemiteta — HTTPS-ist digiallkirjani.
 published: 2026-08-01
+updated: 2026-12-10
 category: Krüptograafia
 tags:
   - krüptograafia

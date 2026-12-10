@@ -1,7 +1,8 @@
 ---
 title: Mida ma õppisin oma külmrahakottidest
-description: Olen aastate jooksul kasutanud mitut eri külmrahakotti — Ledger, GridPlus Lattice1, D'CENT, Cypherock X1. Mõned tähelepanekud, mis kehtivad enamiku kohta.
+description: Olen aastate jooksul kasutanud mitut eri külmrahakotti — Ledger, GridPlus Lattice1, Cypherock X1. Mõned tähelepanekud, mis kehtivad enamiku kohta.
 published: 2026-08-11
+updated: 2026-12-10
 category: Krüptorahad
 tags:
   - krüptorahad
@@ -11,7 +12,7 @@ lang: et
 author: sergei
 ---
 
-Olen aastate jooksul jõudnud proovida mitut külmrahakotti — Ledger, GridPlus Lattice1, D'CENT, Cypherock X1. Igaühel on oma lähenemine, aga enamik esmamuljeid kehtib nende kõigi kohta.
+Olen aastate jooksul jõudnud proovida mitut külmrahakotti — Ledger, GridPlus Lattice1, Cypherock X1. Igaühel on oma lähenemine, aga enamik esmamuljeid kehtib nende kõigi kohta.
 
 **Esmane seadistus on lihtsam, kui arvad.** Suurema ekraaniga seadmed (Lattice1 kindlasti) teevad selle veelgi kiiremaks — mõne minutiga saad kõik valmis. Väiksema ekraaniga seadmed nõuavad pisut rohkem tähelepanu, aga põhimõte on kõigil sama.
 

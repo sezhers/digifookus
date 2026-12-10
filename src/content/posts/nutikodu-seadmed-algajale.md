@@ -2,6 +2,7 @@
 title: Nutikodu seadmed algajale
 description: Nutipirnist nutilukuni — kust alustada, kui soovid oma kodu nutikamaks muuta ilma, et kõik korraga ümber ehitad.
 published: 2026-08-05
+updated: 2026-12-10
 category: Tehnoloogia
 tags:
   - nutikodu

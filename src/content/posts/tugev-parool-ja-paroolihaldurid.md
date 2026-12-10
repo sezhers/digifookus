@@ -2,6 +2,7 @@
 title: Tugev parool ja paroolihaldurid
 description: Mis on tugev parool, miks "P@rool123" seda pole ja kuidas paroolihaldur ning pääsuvõtmed (passkeys) aitavad oma kontosid päriselt kaitsta.
 published: 2026-08-03
+updated: 2026-12-10
 category: Turvalisus
 tags:
   - turvalisus

@@ -2,6 +2,7 @@
 title: "Andmepüük (phishing): 7 märki, mille järgi petukirja ära tunda"
 description: Mis on andmepüük ehk phishing ja kuidas petukirja või -sõnumit ära tunda enne kliki tegemist. 7 märki, mida kontrollida, ja mida teha, kui oled juba klikkinud.
 published: 2026-08-04
+updated: 2026-12-10
 category: Turvalisus
 tags:
   - turvalisus

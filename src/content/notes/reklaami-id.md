@@ -2,6 +2,7 @@
 title: "Reklaami-ID: väike seade, mida tasub kontrollida"
 description: Telefonis on peidus üks tunnus, mis aitab äppidel ja reklaamivõrgustikel sind ära tunda üle rakenduste. Selle saab välja lülitada.
 published: 2026-08-08
+updated: 2026-12-10
 category: Privaatsus
 tags:
   - privaatsus

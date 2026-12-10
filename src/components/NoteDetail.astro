@@ -92,6 +92,14 @@ const schemas = [schema, breadcrumbSchema];
         >
           {date}
         </time>
+        {note.data.updated && (
+          <>
+            <span class="text-muted-foreground/50">·</span>
+            <span class="font-mono text-xs uppercase text-muted-foreground">
+              Uuendatud <time datetime={note.data.updated.toISOString()}>{formatDate(note.data.updated)}</time>
+            </span>
+          </>
+        )}
         {note.data.category && (
           <>
             <span class="text-muted-foreground/50">·</span>

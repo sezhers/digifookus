@@ -2,6 +2,7 @@
 title: "Tarbetud tellimused: kuidas need üles leida ja tühistada"
 description: Enamikul inimestel jookseb kontolt iga kuu raha tellimuste eest, mida nad ammu ei kasuta. Samm-sammuline juhend oma tellimuste ülevaatamiseks.
 published: 2026-08-05
+updated: 2026-12-10
 category: Digiteenused
 tags:
   - digiteenused

@@ -2,6 +2,7 @@
 title: Tehisintellekti tööriistad eesti keeles
 description: Ülevaade sellest, kuidas suured keelemudelid eesti keelega hakkama saavad ja millele tasub tööriista valides tähelepanu pöörata.
 published: 2026-08-02
+updated: 2026-12-10
 category: Tehisintellekt
 tags:
   - tehisintellekt
