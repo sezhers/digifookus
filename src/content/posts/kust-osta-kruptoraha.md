@@ -68,6 +68,7 @@ Praktikas: kui ostad korraga paarsada eurot või rohkem, on Kraken Pro peaaegu a
 - **Coinbase Advanced** aktiivsemaks kauplemiseks — sama konto, eraldi vaade.
 - Suur valik krüptorahasid, korduvad ostud, steikimine.
 - Börsiettevõttena avaldab Coinbase regulaarselt auditeeritud finantsaruandeid.
+- Coinbase Advanced'is saab kaubelda ka futuuride ja perpetuaalsete futuuridega ehk *perpetuals* (tasud vastavalt 0,02% ning 0,015% maker / 0,03% taker). Need on mõeldud kogenud kauplejatele — võimendusega kauplemine võib kiiresti viia kogu panuse kaotamiseni.
 
 **Tasud — Coinbase vs Coinbase Advanced:**
 
