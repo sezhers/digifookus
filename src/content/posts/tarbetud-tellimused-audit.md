@@ -31,6 +31,12 @@ Erinevate ettevõtete tellimuspõhine mudel on meelega hõlbustatud ühes suunas
 
 **4. Sea meeldetuletus tasuta prooviperioodide jaoks.** Kui liitud uue teenusega tasuta prooviga, pane kalendrisse meeldetuletus paar päeva enne perioodi lõppu — see on lihtsaim viis vältida märkamatut üleminekut tasulisele plaanile.
 
+## Ka Euroopa Liit tahab tühistamist lihtsamaks teha
+
+2026. aasta novembris esitas Euroopa Komisjon digiõigluse määruse (*Digital Fairness Act*) eelnõu, mis võtab sihikule just need lõksud: tasuta prooviperioodid, mis muutuvad märkamatult tasuliseks, ja tellimused, mida on keerulisem tühistada kui sõlmida. Eelnõu järgi peaks digitaalse lepingu tühistamine olema sama lihtne kui liitumine.
+
+Tegu on siiski alles ettepanekuga — enne jõustumist peavad selle heaks kiitma Euroopa Parlament ja liikmesriigid, mis võtab tavaliselt aastaid. Seni jääb oma tellimuste ülevaatamine sinu enda teha.
+
 ## Väike harjumus, mis tasub end ära
 
 Tellimuste ülevaatamine üks kord kvartalis (mitte ainult üks kord aastas) hoiab asjad kontrolli all, ilma et peaksid muretsema iga üksiku makse pärast. See on üks väheseid rahaharjumusi, mis ei nõua eelarve piiramist ega loobumist — ainult teadlikkust selle üle, mille eest sa juba maksad.

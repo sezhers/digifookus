@@ -11,7 +11,7 @@ lang: et
 author: sergei
 ---
 
-Olen aastate jooksul jõudnud proovida mitut külmrahakotti — Ledger, GridPlus Lattice1, Cypherock X1. Igaühel on oma lähenemine, aga enamik esmamuljeid kehtib nende kõigi kohta.
+Olen aastate jooksul jõudnud proovida mitut külmrahakotti — Ledger, GridPlus Lattice1, D'CENT, Cypherock X1. Igaühel on oma lähenemine, aga enamik esmamuljeid kehtib nende kõigi kohta.
 
 **Esmane seadistus on lihtsam, kui arvad.** Suurema ekraaniga seadmed (Lattice1 kindlasti) teevad selle veelgi kiiremaks — mõne minutiga saad kõik valmis. Väiksema ekraaniga seadmed nõuavad pisut rohkem tähelepanu, aga põhimõte on kõigil sama.
 
@@ -22,3 +22,5 @@ Olen aastate jooksul jõudnud proovida mitut külmrahakotti — Ledger, GridPlus
 **Kas on kõigile vajalik?** Aus vastus: mitte ilmtingimata. Aga kui summad lähevad juba mõnesse tuhandesse eurosse ja plaanid krüptoga pikemalt tegeleda, on see mõistlik samm.
 
 **Ühilduvus** ei ole enam nii suur probleem, kui varem oli — tänapäeval toimivad enamik levinud seadmeid enamiku levinud äppidega hästi. Kõige laiema ühilduvusega on ikka kõige levinumad tooted.
+
+Kui alles plaanid krüptoraha osta, vaata enne [võrdlust, kust seda Eestis osta saab](/kruptorahad/kust-osta-kruptoraha/) — külmrahakott tuleb mängu siis, kui ostetud vara soovid börsilt enda kätte kanda.

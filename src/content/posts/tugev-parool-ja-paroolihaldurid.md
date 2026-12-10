@@ -20,6 +20,16 @@ Parooli tugevus ei tule sellest, kui palju erimärke seal on, vaid sellest, kui 
 
 Palju tugevam on pikk, juhuslik ja unikaalne parool: midagi sellist nagu `7kv-tempel-vaas-93qz`, mida ei ole võimalik meelde jätta ega mustri järgi ära arvata. Probleem on ilmne — sellist parooli ei jäta keegi pähe, iga konto jaoks eraldi.
 
+### Meeldejääv ja tugev: juhuslikud sõnad
+
+Kui parooli on vaja päriselt meeles pidada (näiteks arvuti sisselogimine või paroolihalduri peasalasõna), on hea valik **paroolifraas** — mitu juhuslikku sõna järjest, näiteks `kalkun-deemon-maasikas`. Pikkus teeb sellise parooli tugevaks, kuigi see koosneb tavalistest sõnadest, ja kummalist pilti on lihtne meelde jätta.
+
+Paar reeglit, et see ka päriselt toimiks:
+
+- **Sõnad peavad olema päriselt juhuslikud.** "Minu-kass-Miisu" või tuntud tsitaat on kerge ära arvata. Lase sõnad valida paroolihalduri generaatoril või vali need täringu ja sõnaloendi abil.
+- **Mida rohkem sõnu, seda tugevam.** Kolm sõna on miinimum; olulisemate kontode puhul (e-post, paroolihaldur) kasuta nelja või viit.
+- **Ka paroolifraas peab olema unikaalne** — ära kasuta sama fraasi mitmes kohas.
+
 ## Sellepärast ongi olemas paroolihaldurid
 
 Paroolihaldur on rakendus, mis genereerib ja salvestab sinu eest juhuslikke, unikaalseid paroole iga konto jaoks — sina pead meeles pidama ainult ühe peasalasõna (master password), mis avab kogu halduri sisu. Kõik muu käib automaatselt: haldur täidab parooli ise, kui logid teenusesse sisse, ja hoiatab, kui mõni parool on nõrk või on juba lekitatud.

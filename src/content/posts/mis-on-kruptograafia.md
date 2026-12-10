@@ -40,4 +40,10 @@ Krüptograafia ei kaitse ainult saladusi — see kaitseb terviklust ja usaldust.
 
 Iga kord, kui midagi internetis "lihtsalt töötab" turvaliselt — olgu see e-pood, pangandus või e-riigi portaal — on selle taga tavaliselt mõni neist samadest põhimõtetest.
 
-Järgmistes artiklites vaatame lähemalt, kuidas krüpteerimine praktikas tööle rakendada — failide, ketaste ja igapäevaste sõnumirakenduste tasandil.
+## Kvantarvutid ja uus krüptograafia
+
+Tulevased võimsad kvantarvutid suudaksid teoreetiliselt murda praegu levinud asümmeetrilise krüpteerimise. Päris sellist kvantarvutit veel pole, aga oht on juba praegu reaalne: ründaja võib krüpteeritud andmed täna salvestada ja need aastate pärast lahti murda.
+
+Seepärast on kasutusele võetud **kvantkindlad** ehk post-kvant-algoritmid, mille USA standardiinstituut NIST standardiseeris 2024. aastal (näiteks ML-KEM). Neid kasutatakse juba igapäevastes rakendustes — näiteks Apple'i iMessage alates iOS 17.4-st. Tavakasutajal pole vaja midagi teha: üleminek käib tarkvarauuenduste kaudu, mistõttu tasub seadmeid ja äppe ajakohasena hoida.
+
+Kui tahad teada, kuidas krüptograafia on seotud plokiahela ja krüptorahaga, loe edasi artiklist [krüptorahad vs krüptograafia](/kruptorahad/kruptorahad-vs-kruptograafia/).
