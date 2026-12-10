@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import ImageWrapper from "@/components/ImageWrapper.astro";
 import { getCoverImage } from "@/utils/image";
-import { getPostUrl, getNoteUrl } from "@/utils/content";
+import { getPostUrl, getNoteUrl, getLastModified } from "@/utils/content";
 import { formatDate, formatMonthYear, slugify } from "@/utils/text";
 import { getAssetPath } from "@/utils/url";
 
@@ -18,8 +18,9 @@ const {
 
 const isNote = post.collection === "notes";
 const cover = isNote ? undefined : getCoverImage(post.data.cover);
-const date = formatDate(post.data.published);
-const monthYear = formatMonthYear(post.data.published);
+const lastModified = getLastModified(post);
+const date = formatDate(lastModified);
+const monthYear = formatMonthYear(lastModified);
 const href = isNote
   ? getNoteUrl(post.id, post.filePath, post.data.category)
   : getPostUrl(post.id, post.filePath, post.data.category);
@@ -52,7 +53,7 @@ const isArchive = variant === "archive";
     <>
       <div class="flex flex-col gap-1">
         <time
-          datetime={post.data.published.toISOString()}
+          datetime={lastModified.toISOString()}
           class="font-mono text-xs text-muted-foreground tabular-nums"
         >
           {monthYear}
@@ -89,7 +90,7 @@ const isArchive = variant === "archive";
     <div class="flex flex-col gap-3">
       <div class="flex flex-wrap items-center gap-2">
         <time
-          datetime={post.data.published.toISOString()}
+          datetime={lastModified.toISOString()}
           class="rounded-xs border border-border px-1 font-mono text-xs uppercase tabular-nums text-muted-foreground"
         >
           {date}

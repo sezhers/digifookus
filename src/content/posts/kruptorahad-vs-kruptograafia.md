@@ -2,6 +2,7 @@
 title: Krüptorahad vs krüptograafia — mis on krüptoraha ja mille poolest need erinevad?
 description: Mis on krüptoraha, millised krüptorahad on olemas (Bitcoin, Ethereum, stabiilsed mündid) ja miks krüptoraha, plokiahel ja krüptograafia on kolm eri asja.
 published: 2026-08-02
+updated: 2026-12-10
 category: Krüptorahad
 tags:
   - krüptorahad

@@ -2,6 +2,7 @@
 title: "Tarbetud tellimused: kuidas need üles leida ja tühistada"
 description: Enamikul inimestel jookseb kontolt iga kuu raha tellimuste eest, mida nad ammu ei kasuta. Samm-sammuline juhend oma tellimuste ülevaatamiseks.
 published: 2026-08-05
+updated: 2026-12-10
 category: Digiteenused
 tags:
   - digiteenused
@@ -30,6 +31,12 @@ Erinevate ettevõtete tellimuspõhine mudel on meelega hõlbustatud ühes suunas
    - **Ei mäleta, millal viimati kasutasin** — tühista.
 
 **4. Sea meeldetuletus tasuta prooviperioodide jaoks.** Kui liitud uue teenusega tasuta prooviga, pane kalendrisse meeldetuletus paar päeva enne perioodi lõppu — see on lihtsaim viis vältida märkamatut üleminekut tasulisele plaanile.
+
+## Ka Euroopa Liit tahab tühistamist lihtsamaks teha
+
+2026. aasta novembris esitas Euroopa Komisjon digiõigluse määruse (*Digital Fairness Act*) eelnõu, mis võtab sihikule just need lõksud: tasuta prooviperioodid, mis muutuvad märkamatult tasuliseks, ja tellimused, mida on keerulisem tühistada kui sõlmida. Eelnõu järgi peaks digitaalse lepingu tühistamine olema sama lihtne kui liitumine.
+
+Tegu on siiski alles ettepanekuga — enne jõustumist peavad selle heaks kiitma Euroopa Parlament ja liikmesriigid, mis võtab tavaliselt aastaid. Seni jääb oma tellimuste ülevaatamine sinu enda teha.
 
 ## Väike harjumus, mis tasub end ära
 

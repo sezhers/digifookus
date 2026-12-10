@@ -7,7 +7,7 @@ import PostFeed from "@/components/PostFeed.astro";
 import NotesGrid from "@/components/NotesGrid.astro";
 import StructuredData from "@/components/StructuredData.astro";
 import { getConfig } from "@/utils/config";
-import { getAllPosts, getAllNotes, getPostUrl } from "@/utils/content";
+import { getAllPosts, getAllNotes, getPostUrl, getLastModified } from "@/utils/content";
 import { getCoverImage } from "@/utils/image";
 import { formatDate, slugify } from "@/utils/text";
 import { absoluteUrl, getAssetPath } from "@/utils/url";
@@ -29,7 +29,7 @@ const feedPosts = featuredEntry
   : [];
 
 const coverImage = getCoverImage(featuredEntry?.data.cover);
-const dateLabel = featuredEntry ? formatDate(featuredEntry.data.published) : undefined;
+const dateLabel = featuredEntry ? formatDate(getLastModified(featuredEntry)) : undefined;
 
 const schema = {
   "@context": "https://schema.org",

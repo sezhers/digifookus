@@ -2,6 +2,7 @@
 title: Mille eest VPN kaitseb (ja mille eest mitte)?
 description: VPN kaitseb sinu liiklust avalikus WiFi-s ja peidab sirvimise internetiteenuse pakkuja eest. Andmepüügi, pahavara ja nõrkade paroolide eest see ei kaitse.
 published: 2026-08-04
+updated: 2026-12-10
 category: Privaatsus
 tags:
   - privaatsus
