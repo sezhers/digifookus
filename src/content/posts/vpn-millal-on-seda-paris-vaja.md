@@ -1,6 +1,6 @@
 ---
-title: VPN — millal on seda päriselt vaja?
-description: VPN-i turundatakse kui universaalset turvalahendust. Tegelikkuses lahendab see kitsamat probleemi, kui reklaamid annavad mõista.
+title: Mille eest VPN kaitseb (ja mille eest mitte)?
+description: VPN kaitseb sinu liiklust avalikus WiFi-s ja peidab sirvimise internetiteenuse pakkuja eest. Andmepüügi, pahavara ja nõrkade paroolide eest see ei kaitse.
 published: 2026-08-04
 category: Privaatsus
 tags:
@@ -13,6 +13,10 @@ author: sergei
 ---
 
 VPN-ide (Virtual Private Network) reklaamid lubavad sageli kõike korraga: turvalisust, privaatsust, kaitset häkkerite eest, ligipääsu kogu maailma sisule. Osa sellest on tõsi, osa on turundus. Kasulik on teada, mida VPN tegelikult teeb, enne kui otsustad, kas ja millal seda kasutada.
+
+## Milliste ohtude eest kaitseb VPN-i (virtuaalne privaatvõrk) kasutamine?
+
+Lühike vastus: VPN kaitseb sinu internetiühendust teel sinu seadmest VPN-serverini. See tähendab, et **avalikus WiFi-võrgus ei saa keegi su liiklust pealt kuulata**, **internetiteenuse pakkuja ei näe, milliseid lehti külastad**, ja **veebilehed ei näe sinu päris IP-aadressi ega asukohta**. VPN ei kaitse andmepüügi, pahavara ega nõrkade paroolide eest — need on eraldi probleemid, mida käsitleme allpool.
 
 ## Mida VPN päriselt teeb
 
