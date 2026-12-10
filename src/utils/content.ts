@@ -39,17 +39,19 @@ function isVisiblePost(post: Post): boolean {
   return !isDraft && !isFuturePost;
 }
 
+/**
+ * The date an entry was last changed: `updated` when set, otherwise
+ * `published`. Used for every listing date and sort order.
+ */
+export function getLastModified(entry: {
+  data: { published: Date; updated?: Date };
+}): Date {
+  return entry.data.updated ?? entry.data.published;
+}
+
 function sortPosts(posts: Post[]): Post[] {
   return posts.sort((a, b) => {
-    const aDate = new Date(
-      a.data.updated ?? a.data.published
-    ).getTime();
-
-    const bDate = new Date(
-      b.data.updated ?? b.data.published
-    ).getTime();
-
-    return bDate - aDate;
+    return getLastModified(b).getTime() - getLastModified(a).getTime();
   });
 }
 
@@ -105,15 +107,7 @@ function isVisibleNote(note: Note): boolean {
 
 function sortNotes(notes: Note[]): Note[] {
   return notes.sort((a, b) => {
-    const aDate = new Date(
-      a.data.updated ?? a.data.published
-    ).getTime();
-
-    const bDate = new Date(
-      b.data.updated ?? b.data.published
-    ).getTime();
-
-    return bDate - aDate;
+    return getLastModified(b).getTime() - getLastModified(a).getTime();
   });
 }
 
@@ -130,14 +124,14 @@ export async function getAllNotes(): Promise<Note[]> {
 }
 
 /**
- * Posts and notes combined, sorted by published desc. The one shared source
+ * Posts and notes combined, sorted by last modified desc. The one shared source
  * of "every entry" for the archive and browse pages.
  */
 export async function getAllEntries(): Promise<(Post | Note)[]> {
   const [posts, notes] = await Promise.all([getAllPosts(), getAllNotes()]);
 
   return [...posts, ...notes].sort(
-    (a, b) => b.data.published.valueOf() - a.data.published.valueOf()
+    (a, b) => getLastModified(b).getTime() - getLastModified(a).getTime()
   );
 }
 
@@ -395,14 +389,14 @@ export function getPostsGroupedByYear(
   entries: Post[]
 ): [string, Post[]][] {
   const grouped = entries.reduce<Record<string, Post[]>>((acc, entry) => {
-    const year = entry.data.published.getFullYear().toString();
+    const year = getLastModified(entry).getFullYear().toString();
     (acc[year] ??= []).push(entry);
     return acc;
   }, {});
 
   for (const year in grouped) {
     grouped[year].sort(
-      (a, b) => b.data.published.valueOf() - a.data.published.valueOf()
+      (a, b) => getLastModified(b).getTime() - getLastModified(a).getTime()
     );
   }
 
@@ -415,14 +409,14 @@ export function getNotesGroupedByYear(
   entries: Note[]
 ): [string, Note[]][] {
   const grouped = entries.reduce<Record<string, Note[]>>((acc, entry) => {
-    const year = entry.data.published.getFullYear().toString();
+    const year = getLastModified(entry).getFullYear().toString();
     (acc[year] ??= []).push(entry);
     return acc;
   }, {});
 
   for (const year in grouped) {
     grouped[year].sort(
-      (a, b) => b.data.published.valueOf() - a.data.published.valueOf()
+      (a, b) => getLastModified(b).getTime() - getLastModified(a).getTime()
     );
   }
 

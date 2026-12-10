@@ -4,7 +4,7 @@ import type { CollectionEntry } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import GalleryLightbox from "@/components/GalleryLightbox.astro";
 import StructuredData from "@/components/StructuredData.astro";
-import { getAllPages, getNoteSlugPath, getPageSlugPath, getPageUrl, getNoteUrl, buildBacklinkMap } from "@/utils/content";
+import { getAllPages, getNoteSlugPath, getPageSlugPath, getPageUrl, getNoteUrl, buildBacklinkMap, getLastModified } from "@/utils/content";
 import { formatDate, slugify } from "@/utils/text";
 import { getAssetPath, absoluteUrl, getOgImagePath } from "@/utils/url";
 import { getConfig } from "@/utils/config";
@@ -18,7 +18,8 @@ const { note } = Astro.props;
 const { Content } = await render(note);
 
 const siteConfig = await getConfig();
-const date = formatDate(note.data.published);
+const lastModified = getLastModified(note);
+const date = formatDate(lastModified);
 
 const backlinkMap = await buildBacklinkMap();
 const noteSlug = getNoteSlugPath(note.id, note.filePath);
@@ -87,16 +88,16 @@ const schemas = [schema, breadcrumbSchema];
 
       <div class="not-prose mt-4 flex items-center gap-2">
         <time
-          datetime={note.data.published.toISOString()}
+          datetime={lastModified.toISOString()}
           class="rounded-xs border border-border px-1 font-mono text-xs uppercase tabular-nums text-muted-foreground"
         >
-          {date}
+          {note.data.updated && "Uuendatud "}{date}
         </time>
         {note.data.updated && (
           <>
             <span class="text-muted-foreground/50">·</span>
             <span class="font-mono text-xs uppercase text-muted-foreground">
-              Uuendatud <time datetime={note.data.updated.toISOString()}>{formatDate(note.data.updated)}</time>
+              Avaldatud <time datetime={note.data.published.toISOString()}>{formatDate(note.data.published)}</time>
             </span>
           </>
         )}
@@ -127,7 +128,7 @@ const schemas = [schema, breadcrumbSchema];
       <hr class="not-prose mt-6 border-border/50" />
       <aside data-pagefind-body>
         <meta data-pagefind-meta="title[content]" content={note.data.title} />
-        <meta data-pagefind-sort="date[content]" content={note.data.published.toISOString()} />
+        <meta data-pagefind-sort="date[content]" content={lastModified.toISOString()} />
         <meta data-pagefind-filter="collection[content]" content={note.collection} />
         <meta data-pagefind-filter="category[content]" content={note.data.category} />
         <Content />
